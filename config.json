@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "studioVersion": "1.4.32",
+  "optimizer": {
+    "engine": "Aura Digital v5.6.4",
+    "profileKB": 500,
+    "exactAura500": true
+  },
+  "appearance": {
+    "style": "signature",
+    "coverStyle": "classic",
+    "mobileCoverMode": "mixed",
+    "coverBoxOpacity": 91,
+    "bannerOverlay": 50,
+    "revealStyle": "soft",
+    "studioName": "Nuestra Historia",
+    "brandMode": "logo",
+    "logoPath": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-001-a3f05edd08215a8f.png",
+    "accentColor": "#a58d63",
+    "backgroundColor": "#f5f2ec",
+    "textColor": "#2f2c28"
+  },
+  "social": {
+    "title": "",
+    "description": "",
+    "imageSource": "hero",
+    "cropX": 50,
+    "cropY": 50,
+    "zoom": 100,
+    "customPath": "",
+    "publicUrl": "https://auradigitaljal.com/isabela-adamaris/",
+    "imagePath": "og-preview.jpg"
+  },
+  "event": {
+    "title": "Isabela Adamaris ",
+    "date": "2027-01-02",
+    "heroEyebrow": "Mis Xv años",
+    "subtitle": "Sesión pre-xv ",
+    "description": "Gracias por ser parte de esta historia.",
+    "heroX": 50,
+    "heroY": 72,
+    "heroPath": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-002-9f6d0d3feddd0140.jpg"
+  },
+  "sectionOrder": [
+    "getting-ready",
+    "misa",
+    "recepcion",
+    "vals",
+    "fiesta",
+    "videos"
+  ],
+  "sections": [
+    {
+      "id": "getting-ready",
+      "label": "Galería digital ",
+      "title": "Isabela | Capítulo XV",
+      "enabled": true,
+      "x": 50,
+      "y": 59,
+      "layout": "editorial",
+      "highlightsEnabled": true,
+      "highlightsCount": 6,
+      "galleryDisplay": "expanded",
+      "bannerPath": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-003-f73873873ea55f9a.jpg"
+    },
+    {
+      "id": "misa",
+      "label": "Misa",
+      "title": "La Ceremonia",
+      "enabled": false,
+      "x": 50,
+      "y": 50,
+      "layout": "editorial",
+      "highlightsEnabled": false,
+      "highlightsCount": 6,
+      "galleryDisplay": "manual",
+      "bannerPath": ""
+    },
+    {
+      "id": "recepcion",
+      "label": "Recepción",
+      "title": "La Recepción",
+      "enabled": false,
+      "x": 50,
+      "y": 50,
+      "layout": "masonry",
+      "highlightsEnabled": false,
+      "highlightsCount": 6,
+      "galleryDisplay": "manual",
+      "bannerPath": ""
+    },
+    {
+      "id": "vals",
+      "label": "Vals",
+      "title": "Nuestro Vals",
+      "enabled": false,
+      "x": 50,
+      "y": 50,
+      "layout": "carousel",
+      "highlightsEnabled": false,
+      "highlightsCount": 6,
+      "galleryDisplay": "manual",
+      "bannerPath": ""
+    },
+    {
+      "id": "fiesta",
+      "label": "Fiesta",
+      "title": "La Fiesta",
+      "enabled": false,
+      "x": 50,
+      "y": 50,
+      "layout": "masonry",
+      "highlightsEnabled": false,
+      "highlightsCount": 6,
+      "galleryDisplay": "manual",
+      "bannerPath": ""
+    }
+  ],
+  "photos": [
+    {
+      "id": "pmxgpo8qdt",
+      "name": "_DSC7353 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-004-53d78ab47068f08f.jpg"
+    },
+    {
+      "id": "pmxgpo96du",
+      "name": "_DSC7362 copia .jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-005-0ee8f311ad8aeffc.jpg"
+    },
+    {
+      "id": "pmxgpo9guv",
+      "name": "_DSC7363 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-006-bd107cb6267708aa.jpg"
+    },
+    {
+      "id": "pmxgpo9x4w",
+      "name": "_DSC7376 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-007-ddf401ec513fdf17.jpg"
+    },
+    {
+      "id": "pmxgpoa6tx",
+      "name": "_DSC7385 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-008-20e18323e9fa3073.jpg"
+    },
+    {
+      "id": "pmxgpoanyy",
+      "name": "_DSC7403 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-009-ddb3a9e202bfdda8.jpg"
+    },
+    {
+      "id": "pmxgpob5oz",
+      "name": "_DSC7425 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-010-fd8c4a0f1c7892c1.jpg"
+    },
+    {
+      "id": "pmxgpobmk10",
+      "name": "_DSC7505 copia .jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-011-46c65bca0ad9272d.jpg"
+    },
+    {
+      "id": "pmxgpoc4311",
+      "name": "_DSC7508 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-012-92648930893ce1b5.jpg"
+    },
+    {
+      "id": "pmxgpocgi12",
+      "name": "_DSC7514 copia.jpg",
+      "section": "getting-ready",
+      "width": 5029,
+      "height": 3353,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-013-d08223232482ee3c.jpg"
+    },
+    {
+      "id": "pmxgpocx213",
+      "name": "_DSC7516 copia.jpg",
+      "section": "getting-ready",
+      "width": 5417,
+      "height": 3612,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-014-b384318130874a44.jpg"
+    },
+    {
+      "id": "pmxgpodew14",
+      "name": "_DSC7540 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-015-50489a468ee0ce2b.jpg"
+    },
+    {
+      "id": "pmxgpodxl15",
+      "name": "_DSC7566 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-016-f9635bc9dfeb0356.jpg"
+    },
+    {
+      "id": "pmxgpoeew16",
+      "name": "_DSC7569 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-017-592189cada5feaa5.jpg"
+    },
+    {
+      "id": "pmxgpoeou17",
+      "name": "_DSC7577 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-018-ab84e0d1a5118dfe.jpg"
+    },
+    {
+      "id": "pmxgpof8r18",
+      "name": "_DSC7586 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-019-5a6d21ba8e61cb07.jpg"
+    },
+    {
+      "id": "pmxgpofj419",
+      "name": "_DSC7621 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3023,
+      "height": 4534,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-020-35bdb64081de717e.jpg"
+    },
+    {
+      "id": "pmxgpog2f1a",
+      "name": "_DSC7637 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3590,
+      "height": 5385,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-021-e0f490c77d5026f8.jpg"
+    },
+    {
+      "id": "pmxgpogff1b",
+      "name": "_DSC7642 copia.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-022-7c85e1cc7fa3b807.jpg"
+    },
+    {
+      "id": "pmxgpogxg1c",
+      "name": "_DSC7653 copia.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-023-3ffaef0ee6fbe6ba.jpg"
+    },
+    {
+      "id": "pmxgpoh5m1d",
+      "name": "_DSC7685 copia.jpg",
+      "section": "getting-ready",
+      "width": 5456,
+      "height": 3637,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-024-02d95d990d31961a.jpg"
+    },
+    {
+      "id": "pmxgpohox1e",
+      "name": "_DSC7707 copia.jpg",
+      "section": "getting-ready",
+      "width": 5446,
+      "height": 3631,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-025-2a86cb6e3b59ad3e.jpg"
+    },
+    {
+      "id": "pmxgpohxr1f",
+      "name": "_DSC7723 copia.jpg",
+      "section": "getting-ready",
+      "width": 5039,
+      "height": 3359,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-026-e229e53b27138d0c.jpg"
+    },
+    {
+      "id": "pmxgpoi8h1g",
+      "name": "_DSC7749 copia.jpg",
+      "section": "getting-ready",
+      "width": 3486,
+      "height": 5229,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-027-369ce39998486951.jpg"
+    },
+    {
+      "id": "pmxgpoill1h",
+      "name": "_DSC7760 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3393,
+      "height": 5089,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-028-cfacabd13c7b5e56.jpg"
+    },
+    {
+      "id": "pmxgpoj1a1i",
+      "name": "_DSC7805 copia.jpg",
+      "section": "getting-ready",
+      "width": 3615,
+      "height": 5423,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-029-5dc2bf4432cfb4ca.jpg"
+    },
+    {
+      "id": "pmxgpojg61j",
+      "name": "_DSC7818 copia.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-030-67883078a5ce874d.jpg"
+    },
+    {
+      "id": "pmxgpojwv1k",
+      "name": "_DSC7869 copia.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/isabela-adamaris/assets/img-031-4574657d7660490d.jpg"
+    }
+  ],
+  "videos": {
+    "enabled": true,
+    "eyebrow": "PELÍCULA",
+    "title": "Videos del evento",
+    "items": [],
+    "urls": []
+  },
+  "music": {
+    "enabled": false,
+    "path": "",
+    "name": "",
+    "title": "",
+    "artist": "",
+    "playerVisible": true,
+    "autostart": false,
+    "loop": true
+  },
+  "download": {
+    "enabled": true,
+    "url": "https://we.tl/t-DqXKAKGctpwxFfLp"
+  }
+}
